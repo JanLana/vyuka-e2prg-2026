@@ -1,4 +1,4 @@
-package cz.gyarab.prg.e2.s2.hodina3;
+package cz.gyarab.prg.e2.s2.hodina03;
 
 public class Kun {
     int rada;

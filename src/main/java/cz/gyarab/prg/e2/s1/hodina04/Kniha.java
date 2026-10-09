@@ -1,4 +1,4 @@
-package cz.gyarab.prg.e2.s1.hodina4;
+package cz.gyarab.prg.e2.s1.hodina04;
 
 public class Kniha {
     private String jmeno;
