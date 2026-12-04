@@ -5,11 +5,9 @@ import lombok.Data;
 import lombok.ToString;
 
 
-//@Data
-@ToString
-@AllArgsConstructor
+@Data
 public class Auto {
-    String jmeno;
-    int maximalniRychlost;
-    double spotrebaNa100;
+    private final String jmeno;
+    private final int maximalniRychlost;
+    private final double spotrebaNa100;
 }
